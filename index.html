@@ -36,7 +36,7 @@ table.h{width:100%;table-layout:fixed}.h th,.h td{min-width:0;max-width:none;wid
 <main id="main"></main><div id="m"><div id="box"></div></div><div id="t"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script>
-const API='https://script.google.com/macros/s/AKfycbwkPjGaBEC00pQfhjmYNBIzyowu2nRO1NXljniTVwxy0pflqojeKTyIl1zTXmlaiv6S/exec';
+const API='https://script.google.com/macros/s/AKfycbzjhASpIeHm9ACBFySypne0UELsIr1jGg61jliYfxGf8A_aPueUGYsQpYIpJ3Ngg8EtOg/exec';
 let PW='',VER='0',LOGGED=0,TM,SAVING=0,PEND=null;
 const st=t=>{const e=document.getElementById('st');if(e)e.textContent=t};
 async function call(o){const r=await fetch(API,{method:'POST',body:JSON.stringify(Object.assign({p:PW},o))});return r.json()}
